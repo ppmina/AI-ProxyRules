@@ -20,6 +20,10 @@ PUBLISH_COLLAPSE_SUFFIXES: dict[str, tuple[str, ...]] = {
     "anthropic": (
         "claude.com",
         "claude.ai",
+        "clau.de",
+        "claudeusercontent.com",
+        "claudemcpclient.com",
+        "claudemcpcontent.com",
         "anthropic.com",
     ),
     "cursor": (
