@@ -22,6 +22,9 @@
 - `cursor.txt`
   - `https://raw.githubusercontent.com/ppmina/AI-ProxyRules/release/cursor.txt`
   - `https://cdn.jsdelivr.net/gh/ppmina/AI-ProxyRules@release/cursor.txt`
+- `gemini.txt`
+  - `https://raw.githubusercontent.com/ppmina/AI-ProxyRules/release/gemini.txt`
+  - `https://cdn.jsdelivr.net/gh/ppmina/AI-ProxyRules@release/gemini.txt`
 - `openai.txt`
   - `https://raw.githubusercontent.com/ppmina/AI-ProxyRules/release/openai.txt`
   - `https://cdn.jsdelivr.net/gh/ppmina/AI-ProxyRules@release/openai.txt`
@@ -29,18 +32,18 @@
   - `https://raw.githubusercontent.com/ppmina/AI-ProxyRules/release/ai.txt`
   - `https://cdn.jsdelivr.net/gh/ppmina/AI-ProxyRules@release/ai.txt`
 
-当前已提供 `anthropic.txt`、`cursor.txt`、`openai.txt` 三个提供方文件；后续新增其他提供方文件时，发布地址遵循相同命名规则。
+当前已提供 `anthropic.txt`、`cursor.txt`、`gemini.txt`、`openai.txt` 四个提供方文件；后续新增其他提供方文件时，发布地址遵循相同命名规则。
 
 ## GitHub Releases
 
 - 每次工作流发布时都会创建一个新的 GitHub Release
-- Release 附件会包含当前构建生成的所有 TXT 文件，例如 `anthropic.txt`、`cursor.txt`、`openai.txt` 和 `ai.txt`
+- Release 附件会包含当前构建生成的所有 TXT 文件，例如 `anthropic.txt`、`cursor.txt`、`gemini.txt`、`openai.txt` 和 `ai.txt`
 - 适合在 GitHub 网页端直接下载文件
 
 ## 源文件与构建
 
 - 源文件目录：`source/providers/`
-- 每个文件对应一个提供方，例如 `anthropic.txt`、`cursor.txt`、`openai.txt`
+- 每个文件对应一个提供方，例如 `anthropic.txt`、`cursor.txt`、`gemini.txt`、`openai.txt`
 - 聚合文件 `ai.txt` 会在构建时自动生成
 
 本地构建命令：
